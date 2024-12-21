@@ -19,22 +19,29 @@ Planet names are based on our solar system, though when you arrive on a planet, 
 # License
 ``Last Updated: December 21st, 2024.``
 
-This project is not open-source. All rights to the mod are reserved by its sole creator, Kieran Martin ("NorthWestTrees").
+## License & Permissions
+This is an original mod that I made. The modification and its assets are created and owned by NorthWestTrees Gaming also known as Kieran Martin. 
+The modification and its assets rights are reserved by the sole owner of the modification and may be subject to change. 
+If you have legal questions you may reach out via email ``northwesttreesgaming@gmail.com``.
 
-By downloading this modification from any site, you agree to the following terms:
-
-| # | Title | Terms |
+| Permission title | Permission | Requires credits |
 | --- | --- | --- |
-| 1. | No Redistribution: | You agree not to redistribute the modification, its code, or its assets in any form. |
-| 2. | Modpack Usage: | You are permitted to include this modification in modpacks, provided proper credit is given and a link to an official download source is included. |
-| 3. | Prohibited Malicious Use: | You agree not to use this modification for malicious purposes, including but not limited to creating viruses or causing property damage. |
-| 4. | No Commercial Exploitation: | You agree not to sell, buy, trade, gift, exchange, or otherwise profit from this modification. |
-| 5. | Content Creation: | You are permitted to create and monetize videos featuring this modification on platforms such as YouTube, Twitch, or other social media platforms. |
-| 6. | No Paywalls: | You agree not to restrict access to this modification through paywalls or similar means. |
-| 7. | No Deceptive Practices: | You agree not to mislead others into believing payment is required to access this modification. |
-| 8. | Add-on Creation: | You are permitted to create add-ons for this modification, provided proper credit is given and a link to an official download source is included. |
+| Use in modpacks | ✔ | ✔ |
+| Addons creation | ✔ | ✔ |
+| Making YouTube videos | ✔ | ❌ |
+| Monetizing YouTube videos | ✔ | ✔ |
+| Using the mod for Multiplayer | ✔ | ✔ |
+| Limiting player access in-game | ❌ | / |
+| Copying the mod or its assets | ❌ | / |
+| Reposting or distribution of the mod or its assets | ❌ | / |
+| Monetization or profit from the mod or its assets | ❌ | / |
 
-By using this modification, you acknowledge and agree to these terms.
+## Supported Versions
+### Forge
+- 1.20.1
+### NeoForge
+- 1.21.1
+- Future versions
 
 ***
 
