@@ -11,16 +11,10 @@ Feel free to ask any questions that are not found here on my [Discord Server](ht
 ### Theme
 This modification is a space-based mod that takes inspiration from our solar system. The mod does not focus on it being realistic but rather unique and interesting. 
 
-### Inspiraction
+### Inspiration
 Planet names are based on our solar system, though when you arrive on a planet, you will find that there is a unique ecosystem of biomes, plants, and minerals for each dimension. To survive there you will need to progress in research to unlock technology that will give you progression.
 
 ***
-
-# Credits & Attribution
-| Person | Description |
-| --- | --- |
-| [Exhausted Yami](https://github.com/exhausted-yami) | Created the open/close door animations for the landing craft. |
-| [NorthWestTrees](https://github.com/northwesttrees-gaming) | Lead Artist, Lead Developer, Wiki maintainer. |
 
 # License
 ``Last Updated: December 21st, 2024.``
@@ -41,3 +35,11 @@ By downloading this modification from any site, you agree to the following terms
 | 8. | Add-on Creation: | You are permitted to create add-ons for this modification, provided proper credit is given and a link to an official download source is included. |
 
 By using this modification, you acknowledge and agree to these terms.
+
+***
+
+# Credits & Attribution
+| Person | Description |
+| --- | --- |
+| [Exhausted Yami](https://github.com/exhausted-yami) | Created the open/close door animations for the landing craft. |
+| [NorthWestTrees](https://github.com/northwesttrees-gaming) | Lead Artist, Lead Developer, Wiki maintainer. |
