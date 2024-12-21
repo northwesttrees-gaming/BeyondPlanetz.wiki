@@ -23,6 +23,8 @@ Planet names are based on our solar system, though when you arrive on a planet, 
 | [NorthWestTrees](https://github.com/northwesttrees-gaming) | Lead Artist, Lead Developer, Wiki maintainer. |
 
 # License
+``Last Updated: December 21st, 2024.``
+
 This project is not open-source. All rights to the mod are reserved by its sole creator, Kieran Martin ("NorthWestTrees").
 
 By downloading this modification from any site, you agree to the following terms:
