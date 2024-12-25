@@ -1,6 +1,6 @@
-# Soil Blocks
+# 🧱 Soil Blocks
 - Mars Sand
 - Mars Sandy Grass
-# Stone Blocks
+# 🧱 Stone Blocks
 - Mars Stone
 - Mars Basalt
