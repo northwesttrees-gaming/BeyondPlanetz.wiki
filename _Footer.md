@@ -1,3 +1,4 @@
+# 📚 Categories
 | | | | |
 | --- | --- | --- | --- |
 | 🦺 Armor | 🏝 Biomes | 🧱 [Blocks](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Blocks) | ⚙ Commands |
