@@ -42,3 +42,14 @@ Mars Sand will drop like regular sand when not supported by a non-gravity block.
 
 </ul>
 </td></tr></table>
+<table><tr><td width=10%>
+<h1> 📋 Changes </h1>
+<h3> Release 1.0.0 </h3>
+<ul>
+
+<li>Added Mars Sand</li>
+<li>Added footprint mechanics.</li>
+<li>Added block gravity.</li>
+
+</ul>
+</td></tr></table>
