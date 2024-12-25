@@ -1,5 +1,5 @@
 # Official Beyond Planetz Wiki
-Welcome to the Official Beyond Planetz Wiki!  
+Welcome to the official Beyond Planetz wiki!  
 
 Here you will find official information about this Minecraft modification.  
 
