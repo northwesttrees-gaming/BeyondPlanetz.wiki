@@ -31,7 +31,7 @@ Mars Sand will drop like regular sand when not supported by a non-gravity block.
 </td></tr>
 </table>
 
-<table><tr><td width=100%>
+<table><tr><td width=10%>
 <h1> 📋 Changes </h1>
 <h3> Release 1.0.0 </h3>
 <ul>
