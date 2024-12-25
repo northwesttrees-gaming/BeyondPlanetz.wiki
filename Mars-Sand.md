@@ -8,7 +8,9 @@ Mars Sand can be found in various natural locations on Mars:
 
 ## 🚶 Footprints
 Mars Sand tracks footprints when players or entities walk across it.
-- Disappearing Footprints: Footprints naturally vanish over time, maintaining the dynamic nature of the terrain.
+- Disappearing Footprints: 
+  - Footprints naturally vanish over time, maintaining the dynamic nature of the terrain.
+  - Footprints will also vanish if air is not above the block.
 
 ## 🪂 Gravity
 Mars Sand behaves similarly to Minecraft sand in terms of gravity:
