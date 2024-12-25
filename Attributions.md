@@ -1,4 +1,5 @@
-# Attribution
+# 📜 About Attribution
+This page has attribution to things used in the mod under an attribution license.
 ## Sound Effects
 ### Rocket Launching
 - **Original Title:** [Rocket Launch](https://freesound.org/people/primeval_polypod/sounds/158894/)
