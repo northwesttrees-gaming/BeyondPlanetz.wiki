@@ -1,6 +1,6 @@
 # Attribution
 ## Sound Effects
-### Rocket Launch
+### Rocket Launching
 - **Original Title:** [Rocket Launch](https://freesound.org/people/primeval_polypod/sounds/158894/)
 - **Original Artist:** [primeval_polypod](https://freesound.org/people/primeval_polypod/)
 - **License:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/#ref-appropriate-credit)
