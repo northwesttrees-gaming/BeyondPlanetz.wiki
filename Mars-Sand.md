@@ -1,31 +1,34 @@
-# 🧱 About Mars Sand
-### Generation 
-Mars Sand is a block found on the Mars planet. The block has similar properties to Minecraft sand.  
-- It can often be found where water would have generated naturally such as oceans and rivers.  
-- It can also be found in the Mars Valley biome.
+# 🧱 Mars Sand
+### Overview
+Mars Sand is a block native to the Mars planet, sharing similar properties with Minecraft's sand. It is a key element of the Martian landscape, adding unique mechanics and environmental interactions.
 
-### Footprints
-Mars sand keeps track of footprints when entities or players walk on the top of the block.  
-Footprints will also vanish over time.
+## 🌍 Generation
+Mars Sand can be found in various natural locations on Mars:
+- Aquatic Areas: Often replaces water in locations such as oceans and rivers.
+- Mars Valley Biome: Abundantly present in this biome.
 
-### Gravity
-Mars Sand will drop like regular sand when not supported by a non-gravity block.  
-Walking on Mars Sand with air below can cause the blocks to start to fall,  
-this is normally due to block updates when footprints are applied.
+## 🚶 Footprints
+Mars Sand tracks footprints when players or entities walk across it.
+- Disappearing Footprints: Footprints naturally vanish over time, maintaining the dynamic nature of the terrain.
 
-# Properties
-- **Renewable:** No
-- **Stackable:** Yes (64)
-- **Tool:** Shovel (Wood+)
-- **Blast resistance:** 0.5
-- **Hardness:** 0.5
-- **Luminous:** No
-- **Transparent:** No
-- **Flammable:** No
-- **Catches fire from lava:** No
+## 🪂 Gravity
+Mars Sand behaves similarly to Minecraft sand in terms of gravity:
+- Falling Blocks: Mars Sand drops when unsupported by a non-gravity block.
+- Walking Hazards: Walking on unsupported Mars Sand can trigger block falls due to updates caused by footprints.
 
-# 📋 Changes
-### Release 1.0.0
-- Added Mars Sand
-- Added footprint mechanics.
-- Added block gravity.
+## 🔧 Properties
+- Renewable: No
+- Stackable: Yes (64)
+- Tool Required: Shovel (Wood or higher)
+- Blast Resistance: 0.5
+- Hardness: 0.5
+- Luminous: No
+- Transparent: No
+- Flammable: No
+- Catches Fire from Lava: No
+
+## 📋 Change Log
+### Version 1.0.0
+- Introduced Mars Sand block.
+- Implemented footprint mechanics.
+- Added block gravity behavior.
