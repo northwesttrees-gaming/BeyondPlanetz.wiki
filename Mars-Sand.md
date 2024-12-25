@@ -1,4 +1,3 @@
-# 🧱 Mars Sand
 ### Overview
 Mars Sand is a block native to the Mars planet, sharing similar properties with Minecraft's sand. It is a key element of the Martian landscape, adding unique mechanics and environmental interactions.
 
