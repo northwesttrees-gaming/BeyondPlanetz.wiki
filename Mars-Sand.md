@@ -1,7 +1,7 @@
 # 🧱 Mars Sand
 # Generation
 Mars Sand is a block found on the Mars planet. The block has similar properties to Minecraft sand.
-It can often be found where water would have generated naturally such as oceans and rivers. It can also be found in the 
+It can often be found where water would have generated naturally such as oceans and rivers. It can also be found in the Mars Valley biome.
 
 ### Footprints
 Mars sand keeps track of footprints when entities or players walk on the top of the block. Footprints will also vanish over time.
