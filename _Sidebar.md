@@ -1,5 +1,6 @@
 # 📑 Mod Pages
-- To be announced!
+- [Beyond Planetz - CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/beyond-planetz)
+- Beyond Planetz - MCreator
 # 🎞 Official Videos
 - Planned
 # 🧪 Development
