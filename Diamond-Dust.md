@@ -5,5 +5,12 @@ This resource can then be combined with other dust types to make alloy materials
 ## 🔨 Uses
 Diamond Dust is used to make the following things.
 
-### Blasting & Smelting
+### Crafting
 - [Advanced Alloy Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Dust)
+
+## 🔖 Minecraft Tags
+### Item Tags
+- beyond_planetz:dusts/diamond
+- neoforge:dusts/diamond
+- forge:dusts/diamond
+- c:dusts/diamond
