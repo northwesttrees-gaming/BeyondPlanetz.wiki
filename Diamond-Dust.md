@@ -13,3 +13,8 @@ Diamond Dust is used to make the following things.
 - neoforge:dusts/diamond
 - forge:dusts/diamond
 - c:dusts/diamond
+
+## 📋 Change Log
+### 1.0.0
+- Added a Diamond Dust item.
+- Added Diamond Dust in dusts/diamond tags.
