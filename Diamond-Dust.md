@@ -1,5 +1,5 @@
 # 🧵 Diamond Dust
-Diamond Dust is created by placing Diamonds into the Redstone Grinder block which turns the diamonds into dust.  
+Diamond Dust is created by placing [Diamonds](https://minecraft.wiki/w/Diamond) into the Redstone Grinder block which turns the Diamonds into dust.  
 This resource can then be combined with other dust types to make alloy materials which is useful for other technology.
 
 ## 🔨 Uses
