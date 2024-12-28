@@ -7,7 +7,7 @@
 - [Iron Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Iron-Dust)
 
 ### Ingots
-- Advanced Alloy Ingot
+- [Advanced Alloy Ingot](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Ingot)
 
 ### Fuel
 - Biofuel
