@@ -8,7 +8,7 @@ The resource is to find a balanced cost that is mid-range between [Netherite Ing
 ## 🔨 Uses
 Advanced Alloy Dust is used to make the following things.
 
-- Advanced Alloy Ingots
+- [Advanced Alloy Ingots](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Ingot)
 
 ## 🔖 Minecraft Tags
 ### Item Tags
@@ -21,3 +21,4 @@ Advanced Alloy Dust is used to make the following things.
 ### 1.0.0
 - Added Advanced Alloy Dust item.
 - Added Advanced Alloy Dust to the dusts/advanced_alloy tags.
+- Added Advanced Alloy Dust crafting recipe.
