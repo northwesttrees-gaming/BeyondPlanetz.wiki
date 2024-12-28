@@ -10,7 +10,7 @@
 - [Advanced Alloy Ingot](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Ingot)
 
 ### Fuel
-- Biofuel
+- [Biofuel](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Biofuel)
 
 ### Raw Ore
 - Raw Hematite
