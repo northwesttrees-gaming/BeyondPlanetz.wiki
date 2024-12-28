@@ -14,3 +14,7 @@ Iron Dust is used to make the following things.
 - forge:dusts/iron
 - c:dusts/iron
 
+## 📋 Change Log
+### 1.0.0
+- Added a Iron Dust item.
+- Added Iron Dust in dusts/iron tags.
