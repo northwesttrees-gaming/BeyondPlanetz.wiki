@@ -1,4 +1,4 @@
-# Items Category
+# 🧵 Items Category
 
 ### Dusts
 - Advanced Alloy Dust
