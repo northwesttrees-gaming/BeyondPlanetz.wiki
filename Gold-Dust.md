@@ -1,5 +1,5 @@
 # 🧵 Gold Dust
-Gold Dust is created by placing Gold Ingots into the Redstone Grinder block which turns the [Gold Ingots]() into dust.  
+Gold Dust is created by placing [Gold Ingots](https://minecraft.wiki/w/Gold_Ingot) into the Redstone Grinder block which turns the Gold Ingots into dust.  
 This resource can then be combined with other dust types to make alloy materials which is useful for other technology.
 
 ## 🔨 Uses
