@@ -1,7 +1,7 @@
 # 🧵 Items Category
 
 ### Dusts
-- Advanced Alloy Dust
+- [Advanced Alloy Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Dust)
 - Diamond Dust
 - Gold Dust
 - Iron Dust
