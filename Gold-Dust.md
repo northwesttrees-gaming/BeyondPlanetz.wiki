@@ -14,3 +14,7 @@ Gold Dust is used to make the following things.
 - forge:dusts/gold
 - c:dusts/gold
 
+## 📋 Change Log
+### 1.0.0
+- Added a Gold Dust item.
+- Added Gold Dust in dusts/gold tags.
