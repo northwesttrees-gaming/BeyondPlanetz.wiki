@@ -1,5 +1,10 @@
 # 🚀 Landing Craft
-The Landing Craft is a utility entity in Beyond Planetz that enables travel between space worlds. While advanced in functionality, this guide will break down its usage step by step. For a visual walkthrough, check out our tutorial on [YouTube]().
+The Landing Craft is a utility entity in Beyond Planetz that enables travel between space worlds.
+
+## Landing Gears
+Before you can make your ship you will need to obtain Landing Gears, this can be done in a number of ways.
+- 1 in 100 chance of fishing.
+- Crafting
 
 ## 🛠 Crafting and Placement
 ### Crafting Landing Gears
