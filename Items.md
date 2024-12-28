@@ -4,7 +4,7 @@
 - [Advanced Alloy Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Advanced-Alloy-Dust)
 - [Diamond Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Diamond-Dust)
 - [Gold Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Gold-Dust)
-- Iron Dust
+- [Iron Dust](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Iron-Dust)
 
 ### Ingots
 - Advanced Alloy Ingot
