@@ -4,4 +4,4 @@
 ## 🚀 Vehicle Attributes
 | Attribute name | Default value | Minimum value | Maximum value |
 | --- | --- | --- | --- |
-| max_fuel_tank_size | 7 | 1 | 7000 |
+| max_fuel_tank_size | 7 | 1 | 2048 |
