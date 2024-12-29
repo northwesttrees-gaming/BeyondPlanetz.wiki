@@ -1,7 +1,7 @@
 # 📑 Mod Pages
 - [Beyond Planetz - CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/beyond-planetz)
 - Beyond Planetz - MCreator
-# 🎞 Quick Links
+# 🔗 Quick Links
 - Official Videos
 # 🧪 Development
 - [Bug Reports](https://github.com/northwesttrees-gaming/BeyondPlanetz/issues)
