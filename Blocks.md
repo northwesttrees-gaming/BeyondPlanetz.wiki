@@ -1,9 +1,11 @@
 # 🧱 Blocks Category
 ## 🧱 Soil
-- [Mars Sand](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Mars-Sand)
-- Mars Sandy Grass
+- [Martian Sand](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Mars-Sand)
+- Martian Oasis Grass
+- Martian Forest Grass
 ## 🧱 Rock
-- Mars Stone
-- Mars Basalt
+- Martian Basalt
+- Martian Cobblestone
+- Martian Stone
 ## 🧱 Machines
 - Redstone Grinder
