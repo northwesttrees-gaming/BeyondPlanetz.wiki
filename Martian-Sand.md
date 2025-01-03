@@ -15,12 +15,12 @@ Martian Sand tracks footprints when players or entities walk across it.
   - Footprints naturally vanish over time, maintaining the dynamic nature of the terrain.
   - Footprints will also vanish if air is not above the block.
 
-## 🪂 Gravity
+## Gravity
 Martian Sand behaves similarly to Minecraft sand in terms of gravity:
 - Falling Blocks: Martian Sand drops when unsupported by a non-gravity block.
 - Walking Hazards: Walking on unsupported Martian Sand can trigger block falls due to updates caused by footprints.
 
-## 🔧 Properties
+## Properties
 - Renewable: No
 - Stackable: Yes (64)
 - Tool Required: Shovel (Wood or higher)
@@ -33,7 +33,7 @@ Martian Sand behaves similarly to Minecraft sand in terms of gravity:
 - Piston: Push/Pull
 - Map Color: Orange
 
-## 📋 Change Log
+## Change Log
 ### Version 1.0.0
 - Introduced Martian Sand block.
 - Implemented footprint mechanics.
