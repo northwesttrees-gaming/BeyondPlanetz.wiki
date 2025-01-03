@@ -1,6 +1,6 @@
 # 🧱 Blocks Category
 ## 🧱 Soil
-- [Martian Sand](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Mars-Sand)
+- [Martian Sand](https://github.com/northwesttrees-gaming/BeyondPlanetz/wiki/Martian-Sand)
 - Martian Oasis Grass
 - Martian Forest Grass
 ## 🧱 Rock
